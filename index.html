@@ -19,7 +19,8 @@ h1,h2,h3{font-family:Outfit,system-ui,sans-serif;font-weight:700;line-height:1.1
 .bar b{font:700 19px Outfit,sans-serif;color:var(--g)}.bar nav{display:flex;gap:20px;flex-wrap:wrap;font-weight:500;font-size:15px}
 .bar nav a{text-decoration:none;color:var(--mut)}.bar nav a:hover{color:var(--g)}
 .wrap{padding:clamp(48px,7vw,88px) clamp(18px,5vw,64px);max-width:1180px;margin:0 auto}
-.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero{display:block;padding-top:clamp(56px,9vw,110px);padding-bottom:clamp(56px,9vw,110px)}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}.tags span{background:var(--mint);color:var(--forest);font:600 15px Outfit,sans-serif;padding:7px 18px;border-radius:999px}
 .hero h1{font-size:clamp(40px,6vw,72px)}.hero h1 span{color:var(--g)}
 .hero p{font-size:20px;color:var(--mut);max-width:34em;margin:18px 0 26px}
 .btn{display:inline-block;text-decoration:none;font:600 16px Outfit,sans-serif;padding:12px 26px;border-radius:999px;background:var(--g);color:#fff;transition:transform .15s,background .15s}
@@ -76,11 +77,11 @@ footer{background:var(--forest);color:#9bb8ac;text-align:center;padding:22px 18p
 
 <header class="wrap hero">
   <div>
+    <div class="tags"><span>AI Engineer at TCS</span><span>Claude Developer Certified</span></div>
     <h1>Hi, I'm <span>Nitheesh Krishna D H</span></h1>
     <p>AI engineer at TCS in Trivandrum, building LLM and RAG applications that can be tested and trusted.</p>
     <a class="btn" href="#projects">See my GitHub projects</a><a class="btn o" href="#about">About me</a>
   </div>
-  <div class="circle"><div class="flow"><h3>How my RAG assistant answers a question</h3><ol><li>Search documents with BM25 and TF-IDF</li><li>Merge and rerank the best passages</li><li>Check guardrails: PII, injection, grounding</li><li>Answer with sources, or refuse</li></ol></div></div>
 </header>
 
 <section class="alt sec" id="about"><div class="wrap">
