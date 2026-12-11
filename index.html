@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nitheesh Krishna D H · AI Engineer</title>
+<meta name="claude:search" content="Portfolio of Nitheesh Krishna D H, AI Engineer at TCS in Trivandrum: about, work, GitHub projects (RAG assistant, LLM eval framework, security triage agent, document pipeline), skills and contact.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--g:#00704a;--paper:#f3f9f6;--mint:#d4e9e2;--forest:#1e3932;--ink:#1c2e29;--mut:#486159}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:#fff;color:var(--ink);font:17px/1.65 Figtree,system-ui,sans-serif;padding:0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;font-weight:700;line-height:1.1;letter-spacing:-.01em}a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);display:flex;justify-content:space-between;align-items:center;padding:12px clamp(18px,5vw,64px);border-bottom:1px solid var(--mint)}
+.bar b{font:700 19px Outfit,sans-serif;color:var(--g)}.bar nav{display:flex;gap:20px;flex-wrap:wrap;font-weight:500;font-size:15px}
+.bar nav a{text-decoration:none;color:var(--mut)}.bar nav a:hover{color:var(--g)}
+.wrap{padding:clamp(48px,7vw,88px) clamp(18px,5vw,64px);max-width:1180px;margin:0 auto}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,72px)}.hero h1 span{color:var(--g)}
+.hero p{font-size:20px;color:var(--mut);max-width:34em;margin:18px 0 26px}
+.btn{display:inline-block;text-decoration:none;font:600 16px Outfit,sans-serif;padding:12px 26px;border-radius:999px;background:var(--g);color:#fff;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px);background:#005b3c}.btn.o{background:#fff;color:var(--g);border:2px solid var(--g);margin-left:8px}
+.circle{background:var(--mint);border-radius:50%;aspect-ratio:1;display:grid;place-items:center;padding:6%}
+.flow{background:#fff;border-radius:22px;padding:22px 24px;box-shadow:0 10px 30px rgba(30,57,50,.14);width:92%}
+.flow h3{font-size:17px;margin-bottom:12px}.flow ol{list-style:none;padding:0;display:grid;gap:8px;counter-reset:s}
+.flow li{counter-increment:s;display:flex;gap:10px;align-items:center;font-size:15px}
+.flow li::before{content:counter(s);flex:none;width:26px;height:26px;border-radius:50%;background:var(--g);color:#fff;display:grid;place-items:center;font:600 13px Outfit}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.circle{max-width:420px;margin:0 auto}}
+</style>
+<style>
+.sec h2{font-size:clamp(30px,4vw,44px);margin-bottom:8px}.sec .sub{color:var(--mut);margin-bottom:30px;max-width:44em}
+.alt{background:var(--paper)}
+.about{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:start}
+.about p{margin-bottom:16px}.about .lead{font-size:21px;line-height:1.5;color:var(--forest);font-weight:500}
+.side{display:grid;gap:14px}
+.card{background:#fff;border:1px solid var(--mint);border-radius:20px;padding:22px 24px}
+.alt .card{border-color:transparent}
+.card h3{font-size:18px;color:var(--g);margin-bottom:6px}.card small{color:var(--mut);display:block}
+@media(max-width:820px){.about{grid-template-columns:1fr}}
+.job{display:grid;grid-template-columns:1fr;gap:6px}
+.job h3{font-size:24px}.job .when{color:var(--g);font-weight:600;margin-bottom:10px}
+.job ul{padding-left:20px}.job li{margin-bottom:8px}
+.two{display:grid;grid-template-columns:1.4fr 1fr;gap:20px;align-items:start}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+</style>
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:22px}
+.proj{background:#fff;border:1px solid var(--mint);border-radius:24px;padding:26px;display:flex;flex-direction:column;box-shadow:0 4px 14px rgba(30,57,50,.05);transition:transform .2s,box-shadow .2s}
+.proj:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(30,57,50,.12)}
+.ico{width:46px;height:46px;border-radius:50%;background:var(--g);color:#fff;display:grid;place-items:center;font:700 19px Outfit;margin-bottom:14px}
+.proj h3{font-size:22px;margin-bottom:8px}.proj p{color:var(--mut);margin-bottom:16px;flex:1}
+.stats{display:flex;gap:10px;margin-bottom:16px}
+.stats div{flex:1;background:var(--paper);border-radius:14px;padding:10px 12px;display:flex;flex-direction:column;justify-content:flex-end;font-size:13px;color:var(--mut);line-height:1.3}
+.stats b{font:700 20px Outfit;color:var(--g);margin-bottom:2px}
+.proj .btn{text-align:center;font-size:15px;padding:10px 18px}
+.note{margin-top:22px;font-size:14px;color:var(--mut)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}
+.cols h3{font-size:19px;color:var(--g);margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{background:var(--mint);color:var(--forest);padding:5px 14px;border-radius:999px;font-size:15px;font-weight:500}
+</style>
+<style>
+.band{background:var(--forest);color:#e6f3ed}
+.band h2{color:#fff}.band .grid .card{background:rgba(255,255,255,.08);border:0;color:#e6f3ed}.band .card h3{color:#9ed9c2}
+.contact{background:var(--mint);text-align:center}.contact h2{margin-bottom:12px}.contact p{margin:0 auto 24px;max-width:32em;color:var(--forest)}
+footer{background:var(--forest);color:#9bb8ac;text-align:center;padding:22px 18px calc(22px + env(safe-area-inset-bottom));font-size:14px}
+.fab{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));width:56px;height:56px;border-radius:50%;background:var(--g);color:#fff;display:grid;place-items:center;text-decoration:none;box-shadow:0 8px 20px rgba(0,112,74,.4);font:700 13px Outfit}
+</style>
+</head>
+<body>
+
+<div class="bar"><b>Nitheesh K</b><nav><a href="#about">About</a><a href="#work">Work</a><a href="#projects">GitHub projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></div>
+
+<header class="wrap hero">
+  <div>
+    <h1>Hi, I'm <span>Nitheesh Krishna D H</span></h1>
+    <p>AI engineer at TCS in Trivandrum, building LLM and RAG applications that can be tested and trusted.</p>
+    <a class="btn" href="#projects">See my GitHub projects</a><a class="btn o" href="#about">About me</a>
+  </div>
+  <div class="circle"><div class="flow"><h3>How my RAG assistant answers a question</h3><ol><li>Search documents with BM25 and TF-IDF</li><li>Merge and rerank the best passages</li><li>Check guardrails: PII, injection, grounding</li><li>Answer with sources, or refuse</li></ol></div></div>
+</header>
+
+<section class="alt sec" id="about"><div class="wrap">
+  <h2>About me</h2>
+  <p class="sub">The person behind the projects.</p>
+  <div class="about">
+    <div>
+      <p class="lead">I'm an AI engineer from Trivandrum who likes the part of AI that happens after the demo: making a language-model application reliable enough that a business can depend on it.</p>
+      <p>I joined Tata Consultancy Services in June 2025 as an Artificial Intelligence Engineer. My day-to-day is Python and Flask services, REST APIs, and generative AI built with LLMs, LangChain and prompt engineering, including retrieval-augmented generation for enterprise use cases. I also test what I build: I do hands-on testing of enterprise GenAI applications and their integrations, from requirements and design documents through to deployment.</p>
+      <p>I come to this from a computer science degree at Government College of Engineering Kannur, and before that Sainik School Kazhakootam. Alongside the work, I lead internal training sessions on AI tools and LLM workflows, and I'm an IEEE Execom member and an IEEE Xtreme volunteer.</p>
+      <p>What I care about most is evidence over claims: a RAG answer should be traceable to a source, a model change should be caught by a test before it ships, and an automated action should wait for a human when it matters. The four projects below are built around that idea.</p>
+    </div>
+    <div class="side">
+      <div class="card"><h3>Based in</h3>Trivandrum, India</div>
+      <div class="card"><h3>Role</h3>AI Engineer, TCS<small>June 2025 to present</small></div>
+      <div class="card"><h3>Education</h3>B.Tech, Computer Science<small>Government College of Engineering Kannur</small></div>
+      <div class="card"><h3>Languages</h3>Malayalam, English (C2), Hindi (B1)</div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="work"><div class="wrap">
+  <h2>Work I have done</h2>
+  <p class="sub">What I do at TCS, plus my training and background.</p>
+  <div class="two">
+    <div class="card job">
+      <h3>Artificial Intelligence Engineer, Tata Consultancy Services</h3>
+      <div class="when">June 2025 to present</div>
+      <ul>
+        <li>Develop and integrate Python (Flask) services and REST APIs that connect AI/ML models to enterprise systems and keep data flowing end to end.</li>
+        <li>Design and build generative AI applications with LLMs, LangChain and prompt engineering, including retrieval-augmented workflows.</li>
+        <li>Perform hands-on testing of enterprise GenAI applications and their API integrations, and evaluate model outputs for correctness and reliability.</li>
+        <li>Work with structured data in PostgreSQL and MongoDB, applying data modelling and validation.</li>
+        <li>Build and maintain machine learning models to client requirements, and design automated workflows that cut manual effort.</li>
+        <li>Work with product owners, developers and stakeholders across design, testing and deployment in Agile teams.</li>
+        <li>Lead internal training sessions on AI tools, LLM workflows and best practices.</li>
+        <li>Recognised with the TCS "AI Idea Igniter" award for applied AI innovation.</li>
+      </ul>
+    </div>
+    <div class="side">
+      <div class="card"><h3>Education</h3>B.Tech, Computer Science, Government College of Engineering Kannur<small>Schooling: Sainik School Kazhakootam, Trivandrum</small></div>
+      <div class="card"><h3>Training</h3>Generative AI Foundational Course, Gen AI (TCS), Data Structures and Algorithms, Java Web Development, Delivery Management</div>
+    </div>
+  </div>
+</div></section>
+
+<section class="alt sec" id="projects"><div class="wrap">
+  <h2>My GitHub projects</h2>
+  <p class="sub">Four projects built to show how I work. Each has tests, a README that lists its limits, and CI. All the code is on GitHub.</p>
+  <div class="grid">
+    <article class="proj"><div class="ico">R</div><h3>Enterprise RAG Assistant</h3><p>Answers questions from internal documents with hybrid retrieval (BM25, character n-gram TF-IDF, rank fusion), cites sources, and refuses when the evidence is thin.</p>
+      <div class="stats"><div><b>29</b>eval questions</div><div><b>27</b>tests</div></div><a class="btn" href="https://github.com/nitheesh85/enterprise-rag-assistant">View code on GitHub</a></article>
+    <article class="proj"><div class="ico">E</div><h3>LLM Evaluation Framework</h3><p>Regression tests for LLM apps: declarative suites, pluggable providers, JUnit and baseline reports. It catches a weaker bot before release.</p>
+      <div class="stats"><div><b>10/10 vs 2/10</b>good vs weak bot</div><div><b>35</b>tests</div></div><a class="btn" href="https://github.com/nitheesh85/llm-eval-framework">View code on GitHub</a></article>
+    <article class="proj"><div class="ico">S</div><h3>Security Triage Agent</h3><p>Reads ZAP and Nmap results, merges duplicates, ranks issues by risk, and gates any action behind human approval with an audit log.</p>
+      <div class="stats"><div><b>38 to 22</b>findings to ranked issues</div><div><b>33</b>tests</div></div><a class="btn" href="https://github.com/nitheesh85/security-triage-agent">View code on GitHub</a></article>
+    <article class="proj"><div class="ico">D</div><h3>Document Intelligence Pipeline</h3><p>Extracts invoice fields with rules or Claude, validates them, and routes uncertain documents to human review. Ships with a FastAPI service and Docker setup.</p>
+      <div class="stats"><div><b>0</b>wrong auto-approvals</div><div><b>37</b>tests</div></div><a class="btn" href="https://github.com/nitheesh85/document-intelligence-pipeline">View code on GitHub</a></article>
+  </div>
+  <p style="margin-top:28px"><a class="btn" href="https://github.com/nitheesh85">See all repositories on GitHub</a></p>
+  <p class="note">Figures come from each project's own sample data and tests, not from production use. Each README says what was and was not run.</p>
+</div></section>
+
+<section class="sec" id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <p class="sub">Tools I work with.</p>
+  <div class="cols">
+    <div><h3>AI and LLMs</h3><div class="chips"><span>Generative AI</span><span>LLMs</span><span>Prompt engineering</span><span>LangChain</span><span>RAG design</span><span>Explainable AI (LIME)</span><span>NLP</span></div></div>
+    <div><h3>Backend and data</h3><div class="chips"><span>Python</span><span>Flask</span><span>REST APIs</span><span>Java</span><span>Spring Boot</span><span>React</span><span>SQL</span><span>PostgreSQL</span><span>MongoDB</span></div></div>
+    <div><h3>ML and practice</h3><div class="chips"><span>TensorFlow</span><span>PyTorch</span><span>OpenCV</span><span>Git and GitHub</span><span>Agile and Scrum</span><span>Software testing</span></div></div>
+  </div>
+</div></section>
+
+<section class="band sec" id="recognition"><div class="wrap">
+  <h2>Recognition</h2>
+  <div class="grid" style="margin-top:24px">
+    <div class="card"><h3>TCS "AI Idea Igniter"</h3>Award for contribution to applied AI innovation.</div>
+    <div class="card"><h3>Claude developer certification</h3>Certified by Anthropic.</div>
+    <div class="card"><h3>IEEE Execom</h3>Member, and IEEE Xtreme volunteer.</div>
+  </div>
+</div></section>
+
+<section class="contact sec" id="contact"><div class="wrap">
+  <h2>Let's talk</h2>
+  <p>Hiring for an AI or LLM engineering role? I'd like to hear about it.</p>
+  <a class="btn" href="mailto:nitheeshcz85@gmail.com">Email me</a><a class="btn o" href="https://github.com/nitheesh85">GitHub profile</a>
+</div></section>
+
+<footer>Nitheesh Krishna D H · Trivandrum, India</footer>
+<a class="fab" href="mailto:nitheeshcz85@gmail.com" aria-label="Email Nitheesh">Hi</a>
+</body>
+</html>
