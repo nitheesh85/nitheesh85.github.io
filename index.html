@@ -116,7 +116,10 @@ footer{background:var(--forest);color:#9bb8ac;text-align:center;padding:22px 18p
         <li>Design and build generative AI applications with LLMs, LangChain and prompt engineering, including retrieval-augmented workflows.</li>
         <li>Perform hands-on testing of enterprise GenAI applications and their API integrations, and evaluate model outputs for correctness and reliability.</li>
         <li>Work with structured data in PostgreSQL and MongoDB, applying data modelling and validation.</li>
-        <li>Build and maintain machine learning models to client requirements, and design automated workflows that cut manual effort.</li>
+        <li>Built a real-time product recommendation system that raised click-through rate by 18% and revenue per session by 12%.</li>
+        <li>Built a chatbot over contract documents that tells users whether an action breaches policy and what penalties it risks.</li>
+        <li>Built a sales dashboard with current and forecast sales rates so stores can plan stock and avoid overstocking.</li>
+        <li>Design automated workflows that cut manual effort.</li>
         <li>Work with product owners, developers and stakeholders across design, testing and deployment in Agile teams.</li>
         <li>Lead internal training sessions on AI tools, LLM workflows and best practices.</li>
         <li>Recognised with the TCS "AI Idea Igniter" award for applied AI innovation.</li>
@@ -131,10 +134,12 @@ footer{background:var(--forest);color:#9bb8ac;text-align:center;padding:22px 18p
 
 <section class="alt sec" id="projects"><div class="wrap">
   <h2>My GitHub projects</h2>
-  <p class="sub">Five projects built to show how I work. Each has tests, a README that lists its limits, and CI, and StoreOps is deployed live. All the code is on GitHub.</p>
+  <p class="sub">Six projects built to show how I work. Each has tests, a README that lists its limits, and CI, and StoreOps is deployed live. All the code is on GitHub.</p>
   <div class="grid">
     <article class="proj"><div class="ico">O</div><h3>StoreOps Incident Copilot <span style="font:600 12px Outfit,sans-serif;background:var(--mint);color:var(--g);padding:3px 10px;border-radius:99px;vertical-align:middle">Live demo</span></h3><p>Turns free-text store problems into routed, prioritised tickets with an SLA and runbook-cited first steps. Spending and safety decisions wait for human approval, and every step is audited. Deployed and running.</p>
       <div class="stats"><div><b>100%</b>safety recall</div><div><b>96%</b>category accuracy</div><div><b>72</b>tests</div></div><a class="btn" href="https://storeops-incident-copilot.onrender.com">Open the live demo</a><a class="btn o" style="margin:8px 0 0" href="https://github.com/nitheesh85/storeops-incident-copilot">View code on GitHub</a></article>
+    <article class="proj"><div class="ico">C</div><h3>RetailCare Support Agent</h3><p>A support agent for a fictional cafe chain. Hybrid retrieval (BM25 plus vector embeddings), eight validated tools, allergen answers only from a data table, and refunds that a named person must approve.</p>
+      <div class="stats"><div><b>94.7%</b>recall@5 vs 87.7% BM25</div><div><b>0</b>unsafe actions in 22 safety tests</div><div><b>62</b>tests</div></div><a class="btn" href="https://github.com/nitheesh85/retailcare-support-agent">View code on GitHub</a></article>
     <article class="proj"><div class="ico">R</div><h3>Enterprise RAG Assistant</h3><p>Answers questions from internal documents with hybrid retrieval (BM25, character n-gram TF-IDF, rank fusion), cites sources, and refuses when the evidence is thin.</p>
       <div class="stats"><div><b>29</b>eval questions</div><div><b>27</b>tests</div></div><a class="btn" href="https://github.com/nitheesh85/enterprise-rag-assistant">View code on GitHub</a></article>
     <article class="proj"><div class="ico">E</div><h3>LLM Evaluation Framework</h3><p>Regression tests for LLM apps: declarative suites, pluggable providers, JUnit and baseline reports. It catches a weaker bot before release.</p>
