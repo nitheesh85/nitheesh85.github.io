@@ -131,8 +131,10 @@ footer{background:var(--forest);color:#9bb8ac;text-align:center;padding:22px 18p
 
 <section class="alt sec" id="projects"><div class="wrap">
   <h2>My GitHub projects</h2>
-  <p class="sub">Four projects built to show how I work. Each has tests, a README that lists its limits, and CI. All the code is on GitHub.</p>
+  <p class="sub">Five projects built to show how I work. Each has tests, a README that lists its limits, and CI, and StoreOps is deployed live. All the code is on GitHub.</p>
   <div class="grid">
+    <article class="proj"><div class="ico">O</div><h3>StoreOps Incident Copilot <span style="font:600 12px Outfit,sans-serif;background:var(--mint);color:var(--g);padding:3px 10px;border-radius:99px;vertical-align:middle">Live demo</span></h3><p>Turns free-text store problems into routed, prioritised tickets with an SLA and runbook-cited first steps. Spending and safety decisions wait for human approval, and every step is audited. Deployed and running.</p>
+      <div class="stats"><div><b>100%</b>safety recall</div><div><b>96%</b>category accuracy</div><div><b>72</b>tests</div></div><a class="btn" href="https://storeops-incident-copilot.onrender.com">Open the live demo</a><a class="btn o" style="margin:8px 0 0" href="https://github.com/nitheesh85/storeops-incident-copilot">View code on GitHub</a></article>
     <article class="proj"><div class="ico">R</div><h3>Enterprise RAG Assistant</h3><p>Answers questions from internal documents with hybrid retrieval (BM25, character n-gram TF-IDF, rank fusion), cites sources, and refuses when the evidence is thin.</p>
       <div class="stats"><div><b>29</b>eval questions</div><div><b>27</b>tests</div></div><a class="btn" href="https://github.com/nitheesh85/enterprise-rag-assistant">View code on GitHub</a></article>
     <article class="proj"><div class="ico">E</div><h3>LLM Evaluation Framework</h3><p>Regression tests for LLM apps: declarative suites, pluggable providers, JUnit and baseline reports. It catches a weaker bot before release.</p>
@@ -143,7 +145,7 @@ footer{background:var(--forest);color:#9bb8ac;text-align:center;padding:22px 18p
       <div class="stats"><div><b>0</b>wrong auto-approvals</div><div><b>37</b>tests</div></div><a class="btn" href="https://github.com/nitheesh85/document-intelligence-pipeline">View code on GitHub</a></article>
   </div>
   <p style="margin-top:28px"><a class="btn" href="https://github.com/nitheesh85">See all repositories on GitHub</a></p>
-  <p class="note">Figures come from each project's own sample data and tests, not from production use. Each README says what was and was not run.</p>
+  <p class="note">Figures come from each project's own sample data and tests, not from production use. StoreOps runs on a free host that sleeps when idle, so the demo can take about a minute to wake. Its hours-saved figure is a modelled estimate with assumptions you can change, not a measured saving.</p>
 </div></section>
 
 <section class="sec" id="skills"><div class="wrap">
